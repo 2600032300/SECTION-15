@@ -1,0 +1,285 @@
+1.html is a web development programing used to create static website
+example: Youtube,Cricbuzz,KLU ERP
+2.the structure of html program
+  1.html program is a collection of different tags
+  2.every tag must maintain open and close tags
+     Ex:
+     <html>....open tag
+     </html>....this is closed tag
+     -------------------------------------
+     <head>-
+     </head>
+     -------------------------------------
+     3.Structure of html program:
+         <!DOCTYPE>
+         <html>
+         <title>
+         </title>
+         <body>
+         ------------------------------
+         -----------------------------
+         ---------------
+         </body>
+         </html>
+         -------------------------------------
+         various tags used in web development:
+         -------------------------------------
+         1.HEDAING TAGS:
+         <h1> </h1>
+         <h2> </h2>
+         <h3> </h3>
+         <h4> </h4>
+         <h5> </h5>
+         <h6> </h6>
+
+         <h1>Full Stack Development</h1>
+         <h3>sub heading</h3>
+         ---------------------------------------
+         My Name is Deepak I am From KL UNIVERSITY
+         <p>My Name is Deepak I am From KL UNIVERSITY</p>
+         exmple)
+         write a HTML program to display an employee table with the following details
+         employee id
+         employee Name
+         employee salary
+         employee image
+         edit employee 
+         delete  -
+
+         //tags requried to solve this questions
+         <table> used to create a table
+         <tr>used to create a table row inside the table
+         <td>used to insert data in table
+         <th> used to insert hedaing data in table
+         sol)
+         <table>.....</table>
+         <tr>.........</tr>.....table row
+         <th>.........</th>.....table heading
+         <td>.........</td>......table data
+         -----------------------------------------------
+         image tag:
+         after creating the folder,place an image into the folder.
+         i have given an image in telegram,download that image and place that image in folder s15
+         after  paste the image into folder,kindly check the name of image 
+         ex) my image is :images.webp
+         <img src="name of the image alone with extension" alt="not found" width=50px,height=50px>
+         <img src="imges.webpg" alt="not found" width="50px" height="50px"
+         -----------------------------------------------------------------------------------------
+         https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css
+         --------------------------------------------------------------------------------------
+         WHAT IS CSS?
+         CASCADING STYLE SHEETS.
+         USED TO BEAUTIFY THE HTML PAGES.
+         HOW MANY WAYS WE CAN APPLY CSS TO A HTML DOCUMENT?
+         1.INLINE   CSS
+         2.INTERNAL CSS
+         3.EXTERNAL CSS AND FOR EVERY TYPE ALLOW US TO APPLY VARIOUS WAYS TO ARRANGE ELEMENTS IN THE WEB PAGE
+         1.CSS TO A TAGS
+         2.CSS TO A id
+         3.CSS TO A  CLASS
+         ------------------------------------------------------------------------------------------
+         List:
+         
+         Abbr stand for Abbrevation tag
+         Syntax:<abbr></abbr>
+         -----------------------------------------------------------------------------------------
+         forms in html:
+         forms used to ceate login and registration pages etc.....
+         <lable> eneter your name</lable>
+         <input type="text">
+         <lable> enter your password</lable>
+         <input type="password">
+         ------------------------------------------------------------------------------------------
+         flex and grid in css:
+         flex is a css layout used to place the html elements in flexable positions in web pages.
+         ex palce html elements in left and right or top of webpage or bottom of web page.
+         properties:
+         1.display:flex;
+         flex-direction:left ,right,reverse-right and reverse-left
+         justify-content:space around,space between,center.
+         flex-wrap:np wrap,wrap.reverse wrap
+         ----------------------------------------------------------------------------------------
+         grid in css:
+         grid is a layout used to arrange html elements in a proper position by using the flex along grid doesnot allow tp arrange ELEMENTS
+         Grid properties:
+         1.grid-template-rows
+         2.grid-template-columns
+         3.grid-row
+         4.grid-column
+         --------------------------------------------------------------------------------------------
+         GIT:GOBAL INFORMATION TRACKER.
+         GIT IS A Distributed version control system,
+         Github itrieve,process,and exchange informations a software used to store,retrive,process
+         and exchange information.
+         Step 1:DOWNLOAD AND INSTALL GIT INTO YOUR SYSTEM.
+         Step 2:check the git version after sucessful installation.
+         To check the version:first,open command prompt(windows+R)
+         (in command prompt git--version)
+         step 3:
+          create a folder with name data
+          open that folder in vs code 
+          in the vs code open the terminal
+          *make sure your termmminal must be  in cmd mode.or not.
+          list of command used to transfer data from local system to remote system
+          create a Repo: Repo means a folder
+          we have 2 kids of Repo are there
+          1.Local Repo
+          2.Remote Repo
+          list of the commands used in terminal:
+          1.Git init(after using this command a ,md file is created in localrepo, some times this file may in hidden mode to visible the Md.file)
+          2.git config --gobal user.name"username"
+          what you have given at the time of github account creation.
+          -----------------------------------------------------------------------------------------------------------------------------------------------
+Example for type selector:
+          <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style> 
+        p{ color: green;}
+        h1{ color:red}
+        h2{color:orange}
+    </style>
+</head>
+<body>
+    <h1> Example for Type Selector</h1>
+    <p> This is another line for type selectors</p>
+    <h2> thsi is also a selector</h2>
+</body>
+</html>
+---------------------------------------------------------------------------------------------------
+example for universal selector:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style> 
+       *{
+        color: green;
+       }
+    </style>
+</head>
+<body>
+    <h1> This is example for universal selector</h1>
+    <p> i am deepak</p>
+    <h2>another example for universal selector</h2>
+    <p> am from rjy </p>
+</body>
+</html>
+-----------------------------------------------------------------------------------------
+example for ID SELECTOR:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style> 
+       #Deepak{
+        color: green;
+       }
+       #varun{
+        color: red;
+       }
+    </style>
+</head>
+<body>
+    <h1 id="Deepak"> This is example for  id selector</h1>
+    <h2 id="varun">another example for id selector</h2>
+</body>
+</html>
+---------------------------------------------------------------------------------------------------
+Example for class selector:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style> 
+       .Deepak{
+        color: green;
+       }
+       .varun{
+        color: red;
+       }
+    </style>
+</head>
+<body>
+    <h1 class="Deepak"> This is example for  class selector</h1>
+    <h2 class="varun">another example for class selector</h2>
+</body>
+</html>
+---------------------------------------------------------------------------------------------------
+example for psuedo selector:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       button:hover{
+        background-color: blue;
+       }
+       h2::first-letter{
+        color: aqua;
+        font-size: 2em;
+       }
+    </style>
+</head>
+<body>
+    <h2>Example for Psuedo selector</h2>
+    <button>Click Me</button>
+</body>
+</html>
+-------------------------------------------------------------------------------------------
+Example for decendent selectors:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style> 
+       div p{
+        color:greenyellow
+       }
+    </style>
+</head>
+<body>
+    <h1> Example for Decendent selector</h1>
+    <div>
+        <p> This is a paragraph inside a div.</p>
+        <p>this  is a another paragraph inside the same div.</p>
+    </div>
+    <p> this is outsid the div.</p>
+</body>
+</html>
+-------------------------------------------------------------------------------------------------------------------------------
+GIT NOTES
+----------------
+IN THE TERMINAL:
+1.git init
+2.git config --global user.name"DEEPAK2600032300"
+3.git config --global user.email"pinnintideepak45@gmail.com"
+4.git remote origin httplink paste here
+5.create two html files
+6.git addd .
+7.git commit -m"first commit"
+8.git push -u origin master or main
+--------------------------------------------------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------------------------------------------------
+what is a branch in a git?
+branch is a building block.
+how to create a branch?
+git branch name of branch
+ex:git branch Deepak
+how to swich from one branch to another branch
+command:git checkout branchname
+how to merge two or more branches
+git merge name of the branch

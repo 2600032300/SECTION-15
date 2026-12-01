@@ -1,0 +1,53 @@
+HTML:A LANGUAGE USED TO CREATE STATIC, NON RESPONSIVE  WEB OAGES.
+--------------------------------------------------------------------------------------------------------------
+CSS: USED TO PALCE THE HTML ELEMENTS  IN A WEBPAGES BY USING DIFFERENT KIND OF PROPERTIES LIKE FLEX AND GRID.
+--------------------------------------------------------------------------------------------------------------
+JAVASCRIPT: A LANGUAGE USED TO CREATE DYNAMIC AND REPOSIVE WEB PAGES.
+1.HOW TO SAVE THE JS FILES: TO SAV JS FILES WE USE THE .JS extension
+EX:DEEPAK.JS,VARUN.JS,
+2.WHERE WE CAN WRITE THE JS CODE:
+1.WE USED TO JS CODE IN VS CODE EDITOR OR NODEJS 
+*IF YOU WANT TO RUN ANY IS JS PROGRAM MUST INSTALL NODEJS INTO YOUR SYSYTEM.
+3.TO CHECK THE OUTPUT OF JS PROGRAM WE USE EITHER BROWSER OR CONSOLE OR NODEJS
+4.HOW JS EMBEEDED IN HTML:
+WE CAN WRITE JS CODE IN 2 WAYS 
+1.JS CODE INSIDE THE HTML PROGRAM BY USING <SCRIPT></SCRIPT> TAG..
+2.CREATE A JS FILE EXTERNALLY AND IMPORT THAT INTO HTML FILR BY USIBG <SCRIPT SRC=EXTERNAL.JS></SCRIPT>
+3.to check the output of js program we use either Browser or Console or nodejs
+4.How js embeeded in HTML:
+                            
+        we can write js code in 2 ways:
+                1.js code inside the HTML program by using <script></script> Tag.
+                2.create a js file externally and import that into html file by using <script src=external.js></script>
+
+How to Read and print data in Java script:
+----------------------------------------------------------------------------------------------------------------------------------
+
+Document.write()
+
+Document.writeln()
+
+Above to functions are used to print the content.
+
+input function:prompt();..is used to read the content
+---------------------------------------------------------------------------------------------------------------------------------
+variable: named meomory location.
+datatype:used to identify the type of data.
+--------------------------------------------------------------------------------------------------------------------------------
+what is  difference between var,,let,const
+above 3 are the keywords used to allocate meomory to the variables.
+older js version are used var and const
+latest js version are used let and const
+--------------------------------------------------------------------------------------------------------------------------------
+why we are using const:
+const pi=3.14;
+    pi=pi+1;//it is not accepted
+clg(pi);
+---------------------------------------------------------------------------------------------------------------------------------
+var x=10;
+var x-29;....................accepted
+document..write(a);
+------------------------------------------------
+let x=10;
+let x=20;....................not accepted
+document.write(x);
